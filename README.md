@@ -152,6 +152,7 @@ Pre-configured images, standalone gateways, and OS-level packaging for running R
 - [lbatalha/rnmon](https://github.com/lbatalha/rnmon) - A monitoring daemon that pushes Reticulum application metrics to InfluxDB.
 - [0xSeren/Reticulum-Network-Planner](https://github.com/0xSeren/Reticulum-Network-Planner) - Computes ideal LoRa node placement based on geographical data.
 - [directory.rns.recipes](https://directory.rns.recipes/) - A community-run directory of publicly reachable Reticulum entry points (propagation nodes, etc.).
+- [Fallback Atlas Mesh Compare](https://fallbackatlas.com/mesh-compare/) - Comparison of Reticulum, Meshtastic and MeshCore covering routing, transports, encryption and power draw.
 - [rmap.world](https://rmap.world) - A community-run site for discovering and sharing Reticulum interface definitions and node locations.
 - [Community Node List (wiki)](https://github.com/markqvist/Reticulum/wiki/Community-Node-List) - A wiki-maintained list of publicly available community Reticulum nodes and interfaces.
 
